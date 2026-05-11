@@ -35,19 +35,31 @@ pyvenv.cfg
 .idea/
 *.swp
 *.swo
+.history/
 
-# Project Specific
-data/processed/
-embeddings/*.index
-embeddings/*.pkl
+# Project Specific - RAG / Data
+data/
+embeddings/
 *.log
+*.pdf
+*.txt
+!data/README.md
+!embeddings/README.md
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
 
 # Streamlit
 .streamlit/
+static/
 
 # OS
 .DS_Store
 Thumbs.db
+Desktop.ini
 
 # Environment variables
 .env
+.env.*
+!.env.example
