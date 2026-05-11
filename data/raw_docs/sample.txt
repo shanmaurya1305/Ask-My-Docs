@@ -1,0 +1,15 @@
+Artificial Intelligence is the simulation of human intelligence in machines.
+
+RAG (Retrieval-Augmented Generation) improves LLM responses by retrieving relevant documents.
+
+BM25 is a ranking function used in search engines based on term frequency.
+
+Vector embeddings convert text into numerical representations.
+
+Cross-encoders are used for reranking retrieved results.
+
+Chunking splits large documents into smaller pieces for processing.
+
+Latency and cost are important factors in production AI systems.
+
+Evaluation metrics help measure system performance.
